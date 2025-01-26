@@ -1,4 +1,4 @@
-# Welcome to the Sealver Wrapped Wiki!
+# Welcome to Sealver Wrapped Wiki!
 
 # FAQ
 
