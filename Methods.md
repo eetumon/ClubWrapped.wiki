@@ -1,6 +1,14 @@
-# Inaccurate Metrics
+# Inaccurate Methods
 ## Time Estimation
-The Time Estimation method provides a simplified approach to calculating digital communication time investment. By assuming a consistent 30-second duration for each messaging interaction - encompassing both message composition and potential waiting/response time - the algorithm multiplies the total message count by this standard interval. This straightforward model offers a quick approximation of user engagement, recognizing that actual messaging times can vary widely between different individuals and conversation contexts. While not scientifically precise, it delivers a pragmatic snapshot of potential time spent in digital communication.
+- **Fixed Time Assumption**: Assigns a standard 30-second duration to each messaging interaction.
+- **Comprehensive Interaction Model**: Includes both message composition and potential waiting/response time in the 30-second estimate.
+- **Simple Calculation**: Multiplies total message count by the 30-second interval for quick time estimation.
+- **Engagement Approximation**: Provides a rough estimate of user engagement in digital communication.
+- **Context Awareness**: Acknowledges variability in actual messaging times across users and conversations.
 
 ## Dynamic Calculation
-The Dynamic Calculation function employs a straightforward algorithmic approach to identify the most communicatively active member within a digital social environment. By iterating through the server's membership data, it quantifies individual engagement levels based on message frequency. The function incorporates a self-exclusion mechanism to maintain objectivity and prevent self-referential outcomes. It dynamically updates its reference point as it processes the data, ultimately determining the member with the highest communication output. This method provides an efficient means of assessing relative social activity within the digital community, offering insights into patterns of engagement and interaction among participants.
+-  **Algorithmic Scanning**: Systematically iterates through server members to identify the most communicatively active participant.
+-  **Message Frequency Analysis**: Quantifies individual engagement by tracking total message count, excluding the current member.
+-  **Dynamic Reference Point**: Continuously updates the "best buddy" reference as it processes member communication data.
+-  **Objective Selection Mechanism**: Applies a self-exclusion filter to prevent biased or self-referential outcomes.
+-  **Human Verification Layer**: Incorporates a user confirmation step allowing manual validation or adjustment of the algorithmically determined social connection.
