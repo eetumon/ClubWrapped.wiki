@@ -1,3 +1,6 @@
+# Accurate Methods
+All functions, excluding inaccurate methods, are statistically precise.
+
 # Inaccurate Methods
 ## Time Estimation
 - **Fixed Time Assumption**: Assigns a standard 30-second duration to each messaging interaction.
